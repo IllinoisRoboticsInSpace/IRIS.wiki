@@ -1,4 +1,4 @@
-# Welcome to the IRIS-2022 wiki!
+# Welcome to the IRIS-2023 wiki!
 <img style="float: right;" src="https://iris.ae.illinois.edu/files/2018/08/cropped-IRIS-Official-Logo-1.png">
 
 We are the Illinois Robotics in Space Autonomous Team! We represent UIUC at the Nasa Robot Mining Competition.
