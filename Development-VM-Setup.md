@@ -21,3 +21,12 @@ Preconfigured IRIS VM Credentials:
 - 8 processors
 - Select Keyboard
 - Select Minimal Installation
+- Select "Erase disk and install Ubuntu"
+  - Press "Install Now" and "Continue"
+- Select Timezone and press "Continue"
+- Set <Your name> to "iris"
+- Set <Your computer's name> to "iris-vm"
+- Set <Pick a username> to "iris".
+- Set <Choose a password> and <Confirm your password> to " ". Literally just the space character.
+- Skip "Online Accounts", Press Next on "Livepatch", Select "No, don't send system info", Press Next, Press Next on "Welcome to Ubuntu", Select Done on "Ready to go".
+- If the Software Updater application opens up close it.
