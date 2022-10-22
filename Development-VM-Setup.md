@@ -95,6 +95,11 @@ sudo apt-get install git python3-colcon-common-extensions python3-rosdep
 sudo rosdep init # Can fail if already initialized previously, therefore disregard error
 rosdep update
 ```
+## Install Nav2
+```bash
+sudo apt install ros-$ROS_DISTRO-navigation2
+sudo apt install ros-$ROS_DISTRO-nav2-bringup
+```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
 - Remove all attached CD/DVD and Floppy disks from the VM using the VM settings menu while the VM is powered off.
