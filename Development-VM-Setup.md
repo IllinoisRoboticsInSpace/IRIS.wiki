@@ -76,6 +76,7 @@ echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon)
 ```bash
 sudo apt-get install git python3-colcon-common-extensions
+rosdep update
 ```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
