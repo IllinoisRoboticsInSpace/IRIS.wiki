@@ -16,7 +16,22 @@ The IRIS development environment is meant to be consistent among all collaborato
 ## Preconfigured VM Setup Instructions
 - Open WMware Workstation Player
 - Select "Open A Virtual Machine"
-- Navigate to the preconfigured VM folder, open that folder and select the .vmx file. Press "Open"
+- Navigate to the preconfigured VM folder, open that folder and select the .vmx file. Press "Open".
+  - Select "Copied It" when prompted.
+- Open the terminal application and run the following:
+```bash
+sudo apt-get update && sudo apt-get upgrade
+```
+- Clone the GitHub repo into the "~/colcon_ws/src" folder using the following command.
+```bash
+cd ~/colcon_ws/src && git clone https://github.com/IllinoisRoboticsInSpace/IRIS-2023.git
+```
+- Install Repo Dependencies and Make Packages Available in ROS
+```bash
+rosdep install -i --from-path src --rosdistro $ROS_DISTRO -y
+colcon build
+source ~/colcon_ws/install/setup.bash
+```
 
 ### Preconfigured IRIS VM Credentials:
 - Username: iris
@@ -72,11 +87,12 @@ sudo apt install ros-humble-desktop
 Convenience Script (run only once):
 ```bash
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+mkdir ~/colcon_ws/src # Makes colcon workspace location
 ```
 Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon), [rosdep](https://docs.ros.org/en/humble/Tutorials/Intermediate/Rosdep.html)
 ```bash
 sudo apt-get install git python3-colcon-common-extensions python3-rosdep
-sudo rosdep init #Can fail if already initialized previously, therefore disregard error
+sudo rosdep init # Can fail if already initialized previously, therefore disregard error
 rosdep update
 ```
 ## Extra Installation Instructions
