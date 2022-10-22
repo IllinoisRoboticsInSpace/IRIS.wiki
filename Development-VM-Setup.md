@@ -77,7 +77,7 @@ Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/
 ```bash
 sudo apt-get install git python3-colcon-common-extensions python3-rosdep
 sudo rosdep init #Can fail if already initialized previously, therefore disregard error
-sudo rosdep update
+rosdep update
 ```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
