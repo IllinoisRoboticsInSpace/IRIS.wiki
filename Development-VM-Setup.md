@@ -68,7 +68,10 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-a
 sudo apt update
 sudo apt upgrade
 sudo apt install ros-humble-desktop
-#if [ tail -f -n 1 ~/.bashrc | grep "source /opt/ros/humble/setup.bash" ]; then echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc fi
+```
+Convenience Script (run only once):
+```bash
+echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 ```
 Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon)
 ```bash
