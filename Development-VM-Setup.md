@@ -1,24 +1,49 @@
 # IRIS Development Environment Setup
+
 The IRIS development environment is meant to be consistent among all collaborators as time spent configuring dependencies removes time from developing meaningful robot systems. This can be tricky as our development environment requires not only specific dependencies but also a specific operating system. Therefore it is recommended to develop in a virtual machine (vm) such that all development is isolated from the developer's host operating system so any changes to dependencies can be quickly and safely made. This is also necessary for students to keep their host operating system safe from any operating system level changes that might be done in the vm. The recommended and guaranteed way to setup your development environment is to use the preconfigured vm we provide.
+
 ## Host Operating System Options
 - Windows:
   - VMWare Virtual Machine:
-    1. Follow the VMWare Installation Instructions.
-    2. 
+    1. Follow the [VMWare Installation Instructions](#VMware-Installation-Instructions)
+    2. Download the preconfigured VMWare Virtual Machine Folder for the environment you want from the [UofIBox](https://uofi.box.com/s/xefuv04cugxavr3wadn55qbbtfs31ig4).
+    3. Follow the [Preconfigured VM Setup Instructions](#Preconfigured-VM-Setup-Instructions)
 
-# VMWare Installation Instructions:
+## VMWare Installation Instructions
+- Download and Install [VMWare Workstation Player](https://www.vmware.com/products/workstation-player.html).
+  - No license key is needed and it is recommended that the enhanced keyboard drivers be installed during the setup process.
 
+## Preconfigured VM Setup Instructions
+- Open WMware Workstation Player
+- Select "Open A Virtual Machine"
+- Navigate to the preconfigured VM folder, open that folder and select the .vmx file. Press "Open"
 
-# Preconfigured VM Setup Instructions
-Preconfigured IRIS VM Credentials:
+### Preconfigured IRIS VM Credentials:
 - Username: iris
 - Computer name: iris-vm
 - Password (The literal space character): " "
 
-# Detailed Setup Instructions
-- Provide the VM a minimum of 5GB (5120 MB) of RAM.
-- 30 GB of disk storage.
-- 8 processors
+# Detailed VM Setup Instructions
+## Download Corresponding Ubuntu Image
+- For Galactic Ubuntu 20 Focal:
+  - Download the [64-bit PC (AMD64) desktop image](https://releases.ubuntu.com/focal/).
+- For Humble Ubuntu 22 Focal:
+  - Download the [64-bit PC (AMD64) desktop image](https://releases.ubuntu.com/focal/).
+
+## Configure VMWare Virtual Machine
+- In the home menu select "Create a New Virtual Machine"
+- Select "Browse" and select the Ubuntu image.
+- Set the Easy Install Information to that in the [VMWare Installation Instructions](#VMware-Installation-Instructions) section.
+  - The "Full Name" can be set to the "User name".
+- Set the "Virtual machine name" in our case we use "Ubuntu 22 Humble IRIS Base VM" and choose a location to store it (it is recommended to name the folder as the name of the virtual machine.
+- Set the "Maximum disk size (GB)" to at least 30 GB.
+  - Select "Split virtual disk into multiple files"
+- Select "Customize Hardware" and set the following:
+  - Set the RAM to a minimum of 5GB (5120 MB).
+  - Set the number of processors to 8.
+  - Select the "Printer" device and click "Remove"
+- Power on the virtual machine to complete the installation process.
+## Ubuntu Installation
 - Select Keyboard
 - Select Minimal Installation
 - Select "Erase disk and install Ubuntu"
@@ -30,3 +55,14 @@ Preconfigured IRIS VM Credentials:
 - Set <Choose a password> and <Confirm your password> to " ". Literally just the space character.
 - Skip "Online Accounts", Press Next on "Livepatch", Select "No, don't send system info", Press Next, Press Next on "Welcome to Ubuntu", Select Done on "Ready to go".
 - If the Software Updater application opens up close it.
+## Installing ROS 2 Humble
+Install ROS2 2 Humble using [debian packages](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) by running the following commands in order:
+```bash
+sudo apt update && sudo apt install locales
+sudo locale-gen en_US en_US.UTF-8
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+```
+## Extra Installation Instructions
+- Go into the "Ubuntu Software" app and install vscode.
+- Remove all attached CD/DVD and Floppy disks from the VM using the VM settings menu while the VM is powered off.
