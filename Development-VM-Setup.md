@@ -70,6 +70,11 @@ sudo apt upgrade
 sudo apt install ros-humble-desktop
 #if [ tail -f -n 1 ~/.bashrc | grep "source /opt/ros/humble/setup.bash ]; then echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc fi
 ```
+Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon)
+```bash
+sudo apt-get install git python3-colcon-common-extensions
+```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
 - Remove all attached CD/DVD and Floppy disks from the VM using the VM settings menu while the VM is powered off.
+- Go to the Ubuntu settings under "Power" and set "Screen Blank" to "Never".
