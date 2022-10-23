@@ -127,7 +127,7 @@ sudo apt install ros-$ROS_DISTRO-nav2-bringup
 ## Install Arduino Environment Material
 - Follow the instructions in the [Arduino Environment Section](https://github.com/IllinoisRoboticsInSpace/IRIS-2023/wiki/Arduino-Environment-Setup).
 ## Install Realsense SDK
-- For Ubuntu 20 Galactic ((Instructions)[https://github.com/IntelRealSense/realsense-ros/tree/ros2]):
+- For Ubuntu 20 Galactic (Instructions)[https://github.com/IntelRealSense/realsense-ros/tree/ros2]:
 ```bash
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE
 sudo add-apt-repository "deb https://librealsense.intel.com/Debian/apt-repo $(lsb_release -cs) main" -u
@@ -139,9 +139,17 @@ rosdep install -i --from-path src --rosdistro $ROS_DISTRO --skip-keys=librealsen
 colcon build
 source ~/colcon_ws/install/setup.bash
 ```
-- For Ubuntu 22 Humble ((Fix)[https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/blob/main/docs/troubleshooting.md#realsense-driver-doesnt-work-with-ros2-humble], (Instructions)[https://github.com/IntelRealSense/realsense-ros/tree/ros2-beta]):
+- For Ubuntu 22 Humble (Fix)[https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/blob/main/docs/troubleshooting.md#realsense-driver-doesnt-work-with-ros2-humble], (Instructions)[https://github.com/IntelRealSense/realsense-ros/tree/ros2-beta]:
 ```bash
-
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE
+sudo add-apt-repository "deb https://librealsense.intel.com/Debian/apt-repo $(lsb_release -cs) main" -u
+sudo apt-get install librealsense2-dkms librealsense2-utils librealsense2-dev librealsense2-dbg
+cd ~/colcon_ws/src/
+git clone https://github.com/IntelRealSense/realsense-ros.git -b ros2-beta
+cd ~/colcon_ws
+rosdep install -i --from-path src --rosdistro $ROS_DISTRO --skip-keys=librealsense2 -y
+colcon build
+source ~/colcon_ws/install/setup.bash
 ```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
