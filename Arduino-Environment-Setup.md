@@ -1,6 +1,10 @@
 # Arduino IDE Setup
 ## Install
 * For Arduino IDE 2: https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing
+* In Ubuntu 22 install the FUSE2 library as it is missing:
+```bash
+sudo apt install libfuse2
+```
 ## Configuring for the Arduino Due
 * Make sure the Arduino is plugged into its programming port and select Due Programming Port under Tools > Port
 * If the Arduino SAM board Cores is not installed, click `yes` on the prompt to install it so you can program the Due
