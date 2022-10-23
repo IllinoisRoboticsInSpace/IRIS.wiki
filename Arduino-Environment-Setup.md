@@ -12,7 +12,10 @@ sudo apt install libfuse2
 * In the IDE, go to File > Examples > Basic > Blink
 * Press the Arrow button in the upper left hand corner to upload to the Arduino
 * Make sure the onboard LED on the arduino is blinking
-* If you run into an error that says there is an error opening a serial port, follow the instructions at the bottom of this page: https://www.arduino.cc/en/guide/linux. 
+* If you run into an error that says there is an error opening a serial port, follow the instructions found at this page: https://www.arduino.cc/en/guide/linux. Or run this command:
+```bash
+sudo usermod -a -G dialout iris
+```
 YOU MUST RESTART THE VM INSTEAD OF LOGGING IN AND OUT FOR THE CHANGES TO TAKE PLACE
 ***
 # Sabertooth Library setup
