@@ -8,6 +8,11 @@ The IRIS development environment is meant to be consistent among all collaborato
     1. Follow the [VMWare Installation Instructions](#VMware-Installation-Instructions)
     2. Download the preconfigured VMWare Virtual Machine Folder for the environment you want from the [UofIBox](https://uofi.box.com/s/xefuv04cugxavr3wadn55qbbtfs31ig4).
     3. Follow the [Preconfigured VM Setup Instructions](#Preconfigured-VM-Setup-Instructions)
+  - Dual Boot:
+    1. Follow a tutorial on [setting up dual boot](https://www.freecodecamp.org/news/how-to-dual-boot-windows-10-and-ubuntu-linux-dual-booting-tutorial/).
+
+- Linux:
+
 
 ## VMWare Installation Instructions
 - Download and Install [VMWare Workstation Player](https://www.vmware.com/products/workstation-player.html).
