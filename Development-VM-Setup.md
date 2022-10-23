@@ -10,8 +10,19 @@ The IRIS development environment is meant to be consistent among all collaborato
     3. Follow the [Preconfigured VM Setup Instructions](#Preconfigured-VM-Setup-Instructions)
   - Dual Boot:
     1. Follow a tutorial on [setting up dual boot](https://www.freecodecamp.org/news/how-to-dual-boot-windows-10-and-ubuntu-linux-dual-booting-tutorial/).
+    2. Follow the [Detailed VM Setup Instructions](#Detailed-VM-Setup-Instructions).
 
 - Linux:
+  - Follow the [Detailed VM Setup Instructions](#Detailed-VM-Setup-Instructions).
+
+- MAC:
+  - Intel MAC:
+    - Virtual Box:
+      1. Download and Install Virtual Box
+  - M1 MAC:
+    - Docker Container:
+      1. Learn how to create an Ubuntu docker container with similar features to that in the [Configure VMWare Virtual Machine](#Configure VMWare-Virtual-Machine) section.
+      2. Follow the [Installing ROS 2 Humble](#Installing-ROS-2-Humble) instructions.
 
 
 ## VMWare Installation Instructions
@@ -76,7 +87,7 @@ source ~/colcon_ws/install/setup.bash
 - Skip "Online Accounts", Press Next on "Livepatch", Select "No, don't send system info", Press Next, Press Next on "Welcome to Ubuntu", Select Done on "Ready to go".
 - If the Software Updater application opens up close it.
 ## Installing ROS 2 Humble
-Install ROS2 2 Humble using [debian packages](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) by running the following commands in order:
+Setup ROS 2 Install using [debian packages](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) by running the following commands in order:
 ```bash
 sudo apt update && sudo apt install locales
 sudo locale-gen en_US en_US.UTF-8
@@ -106,11 +117,13 @@ sudo apt-get install git python3-colcon-common-extensions python3-rosdep
 sudo rosdep init # Can fail if already initialized previously, therefore disregard error
 rosdep update
 ```
-## Install Nav2
+## Install [Nav2](https://navigation.ros.org/getting_started/index.html#installation)
 ```bash
 sudo apt install ros-$ROS_DISTRO-navigation2
 sudo apt install ros-$ROS_DISTRO-nav2-bringup
 ```
+## Install Arduino Environment Material
+
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
 - Remove all attached CD/DVD and Floppy disks from the VM using the VM settings menu while the VM is powered off.
