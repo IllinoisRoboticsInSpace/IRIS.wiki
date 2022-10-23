@@ -19,7 +19,8 @@ The IRIS development environment is meant to be consistent among all collaborato
   - Intel MAC:
     - Virtual Box:
       1. Download and Install (Virtual Box)[https://www.virtualbox.org/].
-      2. Follow the [Installing ROS 2 Humble](#Installing-ROS-2-Humble) instructions.
+      2. Create an virtual machine with similar features to that in the [Configure VMWare Virtual Machine](#Configure-VMWare-Virtual-Machine) section.
+      3. Follow the [Installing ROS 2 Humble](#Installing-ROS-2-Humble) instructions.
   - M1 MAC:
     - Docker Container:
       1. Learn how to create an Ubuntu docker container with similar features to that in the [Configure VMWare Virtual Machine](#Configure-VMWare-Virtual-Machine) section.
