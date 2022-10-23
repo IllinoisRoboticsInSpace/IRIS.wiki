@@ -123,7 +123,20 @@ sudo apt install ros-$ROS_DISTRO-navigation2
 sudo apt install ros-$ROS_DISTRO-nav2-bringup
 ```
 ## Install Arduino Environment Material
-
+- Follow the instructions in the [Arduino Environment Section](https://github.com/IllinoisRoboticsInSpace/IRIS-2023/wiki/Arduino-Environment-Setup).
+## Install Realsense Dependencies
+- For Ubuntu 20 Galactic:
+```bash
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE
+sudo add-apt-repository "deb https://librealsense.intel.com/Debian/apt-repo $(lsb_release -cs) main" -u
+sudo apt-get install librealsense2-dkms librealsense2-utils librealsense2-dev librealsense2-dbg
+cd ~/colcon_ws/src/
+git clone --depth 1 --branch `git ls-remote --tags https://github.com/IntelRealSense/realsense-ros.git | grep -Po "(?<=tags/)3.\d+\.\d+" | sort -V | tail -1` https://github.com/IntelRealSense/realsense-ros.git
+cd ~/colcon_ws
+rosdep install -i --from-path src --rosdistro $ROS_DISTRO --skip-keys=librealsense2 -y
+colcon build
+source ~/colcon_ws/install/setup.bash
+```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
 - Remove all attached CD/DVD and Floppy disks from the VM using the VM settings menu while the VM is powered off.
