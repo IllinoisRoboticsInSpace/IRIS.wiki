@@ -13,7 +13,7 @@ The IRIS development environment is meant to be consistent among all collaborato
     2. Follow the [Detailed VM Setup Instructions](#Detailed-VM-Setup-Instructions).
 
 - Linux:
-  - Follow the [Detailed VM Setup Instructions](#Detailed-VM-Setup-Instructions).
+  - Follow the [Installing ROS 2 Humble Instructions](#Installing-ROS-2-Humble).
 
 - MAC:
   - Intel MAC:
