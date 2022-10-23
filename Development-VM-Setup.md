@@ -46,6 +46,7 @@ cd ~/colcon_ws/src && git clone https://github.com/IllinoisRoboticsInSpace/IRIS-
 ```
 - Install Repo Dependencies and Make Packages Available in ROS
 ```bash
+cd ~/colcon_ws
 rosdep install -i --from-path src --rosdistro $ROS_DISTRO -y
 colcon build
 source ~/colcon_ws/install/setup.bash
