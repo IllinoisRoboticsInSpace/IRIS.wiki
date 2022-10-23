@@ -87,12 +87,18 @@ sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(source /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
 sudo apt update
 sudo apt upgrade
-sudo apt install ros-humble-desktop
 ```
-Convenience Script (run only once):
+Install Humble:
 ```bash
+sudo apt install ros-humble-desktop
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
-mkdir ~/colcon_ws/src # Makes colcon workspace location
+mkdir -p ~/colcon_ws/src # Makes colcon workspace location
+```
+Install Galactic:
+``bash
+sudo apt install ros-galactic-desktop
+echo "source /opt/ros/galactic/setup.bash" >> ~/.bashrc
+mkdir -p ~/colcon_ws/src # Makes colcon workspace location
 ```
 Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon), [rosdep](https://docs.ros.org/en/humble/Tutorials/Intermediate/Rosdep.html)
 ```bash
