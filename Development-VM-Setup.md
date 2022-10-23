@@ -95,7 +95,7 @@ echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 mkdir -p ~/colcon_ws/src # Makes colcon workspace location
 ```
 Install Galactic:
-``bash
+```bash
 sudo apt install ros-galactic-desktop
 echo "source /opt/ros/galactic/setup.bash" >> ~/.bashrc
 mkdir -p ~/colcon_ws/src # Makes colcon workspace location
