@@ -111,7 +111,7 @@ sudo apt install ros-galactic-desktop
 echo "source /opt/ros/galactic/setup.bash" >> ~/.bashrc
 mkdir -p ~/colcon_ws/src # Makes colcon workspace location
 ```
-Install Extra Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon), [rosdep](https://docs.ros.org/en/humble/Tutorials/Intermediate/Rosdep.html)
+Install Necessary Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon), [rosdep](https://docs.ros.org/en/humble/Tutorials/Intermediate/Rosdep.html)
 ```bash
 sudo apt-get install git python3-colcon-common-extensions python3-rosdep
 sudo rosdep init # Can fail if already initialized previously, therefore disregard error
