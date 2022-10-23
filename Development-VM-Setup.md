@@ -124,7 +124,7 @@ sudo apt install ros-$ROS_DISTRO-nav2-bringup
 ```
 ## Install Arduino Environment Material
 - Follow the instructions in the [Arduino Environment Section](https://github.com/IllinoisRoboticsInSpace/IRIS-2023/wiki/Arduino-Environment-Setup).
-## Install Realsense Dependencies
+## Install Realsense SDK
 - For Ubuntu 20 Galactic:
 ```bash
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE || sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-key F6E65AC044F831AC80A06380C8B3A55A6F3EFCDE
@@ -136,6 +136,10 @@ cd ~/colcon_ws
 rosdep install -i --from-path src --rosdistro $ROS_DISTRO --skip-keys=librealsense2 -y
 colcon build
 source ~/colcon_ws/install/setup.bash
+```
+- For Ubuntu 22 Humble:
+```bash
+
 ```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
