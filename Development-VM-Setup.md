@@ -89,7 +89,7 @@ source ~/colcon_ws/install/setup.bash
 - Set <Choose a password> and <Confirm your password> to " ". Literally just the space character.
 - Skip "Online Accounts", Press Next on "Livepatch", Select "No, don't send system info", Press Next, Press Next on "Welcome to Ubuntu", Select Done on "Ready to go".
 - If the Software Updater application opens up close it.
-## Installing ROS 2 Humble
+## Installing ROS 2
 Setup ROS 2 Install using [debian packages](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) by running the following commands in order:
 ```bash
 sudo apt update && sudo apt install locales
