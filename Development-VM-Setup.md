@@ -13,18 +13,18 @@ The IRIS development environment is meant to be consistent among all collaborato
     2. Follow the [Detailed VM Setup Instructions](#Detailed-VM-Setup-Instructions).
 
 - Linux:
-  - Follow the [Installing ROS 2 Humble Instructions](#Installing-ROS-2-Humble).
+  - Follow the [Installing ROS 2 Humble Instructions](#Installing-ROS-2).
 
 - MAC:
   - Intel MAC:
     - Virtual Box:
       1. Download and Install (Virtual Box)[https://www.virtualbox.org/].
       2. Create an virtual machine with similar features to that in the [Configure VMWare Virtual Machine](#Configure-VMWare-Virtual-Machine) section.
-      3. Follow the [Installing ROS 2 Humble](#Installing-ROS-2-Humble) instructions.
+      3. Follow the [Installing ROS 2 Humble](#Installing-ROS-2) instructions.
   - M1 MAC:
     - Docker Container:
       1. Learn how to create an Ubuntu docker container with similar features to that in the [Configure VMWare Virtual Machine](#Configure-VMWare-Virtual-Machine) section.
-      2. Follow the [Installing ROS 2 Humble](#Installing-ROS-2-Humble) instructions.
+      2. Follow the [Installing ROS 2 Humble](#Installing-ROS-2) instructions.
 
 
 ## VMWare Installation Instructions
