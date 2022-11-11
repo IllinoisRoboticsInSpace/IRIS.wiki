@@ -38,7 +38,7 @@ The IRIS development environment is meant to be consistent among all collaborato
   - Select "Copied It" when prompted.
 - Open the terminal application and run the following:
 ```bash
-sudo apt-get update && sudo apt-get upgrade
+sudo apt-get -y update && sudo apt-get -y upgrade
 ```
 - Clone the GitHub repo into the "~/colcon_ws/src" folder using the following command.
 ```bash
