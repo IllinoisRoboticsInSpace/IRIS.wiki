@@ -24,7 +24,7 @@ The IRIS development environment is meant to be consistent among all collaborato
   - M1 MAC:
     - Docker Container:
       1. Learn how to create an Ubuntu docker container with similar features to that in the [Configure VMWare Virtual Machine](#Configure-VMWare-Virtual-Machine) section.
-      2. Follow the [Installing ROS 2 Humble](#Installing-ROS-2) instructions.
+      2. Follow the [Installing ROS 2](#Installing-ROS-2) instructions.
 
 
 ## VMWare Installation Instructions
