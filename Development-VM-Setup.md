@@ -74,7 +74,7 @@ source ~/colcon_ws/install/setup.bash
   - Select "Split virtual disk into multiple files"
 - Select "Customize Hardware" and set the following:
   - Set the RAM to a minimum of 5GB (5120 MB).
-  - Set the number of processors to 8.
+  - Set the number of processors to 4.
   - Select the "Printer" device and click "Remove"
 - Power on the virtual machine to complete the installation process.
 ## Ubuntu Installation
