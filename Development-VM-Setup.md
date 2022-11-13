@@ -105,26 +105,27 @@ echo "export ROS_DOMAIN_ID=1" >> ~/.bashrc
 ```
 Install Humble:
 ```bash
-sudo apt install ros-humble-desktop
+sudo apt install -y ros-humble-desktop
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 mkdir -p ~/colcon_ws/src # Makes colcon workspace location
+source /opt/ros/humble/setup.bash
 ```
 Install Galactic:
 ```bash
-sudo apt install ros-galactic-desktop
+sudo apt install -y ros-galactic-desktop
 echo "source /opt/ros/galactic/setup.bash" >> ~/.bashrc
 mkdir -p ~/colcon_ws/src # Makes colcon workspace location
+source /opt/ros/galactic/setup.bash
 ```
 Install Necessary Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html#install-colcon), [rosdep](https://docs.ros.org/en/humble/Tutorials/Intermediate/Rosdep.html)
 ```bash
-sudo apt-get install git python3-colcon-common-extensions python3-rosdep
+sudo apt-get install -y git python3-colcon-common-extensions python3-rosdep
 sudo rosdep init # Can fail if already initialized previously, therefore disregard error
 rosdep update
 ```
 ## Install [Nav2](https://navigation.ros.org/getting_started/index.html#installation)
 ```bash
-sudo apt install ros-$ROS_DISTRO-navigation2
-sudo apt install ros-$ROS_DISTRO-nav2-bringup
+sudo apt install -y ros-$ROS_DISTRO-navigation2 ros-$ROS_DISTRO-nav2-bringup
 ```
 ## Install Arduino Environment Material
 - Follow the instructions in the [Arduino Environment Section](https://github.com/IllinoisRoboticsInSpace/IRIS-2023/wiki/Arduino-Environment-Setup).
