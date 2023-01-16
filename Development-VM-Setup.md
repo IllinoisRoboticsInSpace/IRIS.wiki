@@ -173,3 +173,6 @@ source ~/colcon_ws/install/setup.bash
     - Usage when inside a colcon workspace
       - `build` → `colcon build`
       - `build <pkg_names>` → `colcon build --packages_select <pkg_names>`
+
+## Installation Issues
+- If xacro and diagnostic-updater are not found by rosdep, install them manually using `sudo apt-get install ros-galactic-xacro ros-galactic-diagnostic-updater`
