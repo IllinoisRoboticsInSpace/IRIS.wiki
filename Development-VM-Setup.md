@@ -121,7 +121,7 @@ Install Necessary Utilities: git, [colcon](https://docs.ros.org/en/humble/Tutori
 ```bash
 sudo apt-get install -y git python3-colcon-common-extensions python3-rosdep
 sudo rosdep init # Can fail if already initialized previously, therefore disregard error
-rosdep update rosdep update --rosdistro=$ROS_DISTRO
+rosdep update --rosdistro=$ROS_DISTRO
 ```
 ## Install [Nav2](https://navigation.ros.org/getting_started/index.html#installation)
 ```bash
