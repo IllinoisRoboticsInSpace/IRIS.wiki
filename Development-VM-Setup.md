@@ -173,6 +173,15 @@ source ~/colcon_ws/install/setup.bash
     - Usage when inside a colcon workspace
       - `build` → `colcon build`
       - `build <pkg_names>` → `colcon build --packages_select <pkg_names>`
+- Option: Increase Swap Size ([link](https://askubuntu.com/questions/1264568/increase-swap-in-20-04)):
+```bash
+sudo swapoff /swapfile
+sudo rm  /swapfile
+sudo dd if=/dev/zero of=/swapfile bs=1M count=16384
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+```
 
 ## Installation Issues
 - If xacro and diagnostic-updater are not found by rosdep, install them manually using `sudo apt-get install ros-galactic-xacro ros-galactic-diagnostic-updater`
