@@ -146,6 +146,16 @@ source ~/colcon_ws/install/setup.bash
 ```bash
 #TODO
 ```
+## (Optional) Install Rtabmap
+- For Ubuntu 20 Galactic ([Instructions](https://github.com/introlab/rtabmap_ros/tree/ros2#rtabmap_ros)):
+```bash
+cd ~/colcon_ws
+git clone https://github.com/introlab/rtabmap.git src/rtabmap
+git clone --branch ros2 https://github.com/introlab/rtabmap_ros.git src/rtabmap_ros
+rosdep install --from-paths src --ignore-src --skip-keys=librealsense2 -r -y
+export MAKEFLAGS="-j$(nproc)"
+colcon build --symlink-install --cmake-args -DCMAKE_BUILD_TYPE=Release
+```
 ## Extra Installation Instructions
 - Go into the "Ubuntu Software" app and install vscode.
 - Remove all attached CD/DVD and Floppy disks from the VM using the VM settings menu while the VM is powered off.
