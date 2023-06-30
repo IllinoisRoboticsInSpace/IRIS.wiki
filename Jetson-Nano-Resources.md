@@ -23,6 +23,6 @@ Follow this: https://forums.developer.nvidia.com/t/how-to-run-a-script-on-boot/1
 - Example for ci/cd
 - includes a nice realsense transform viewer
 # Make Jetson Nano Image
-1- Create Image File from micro sd card: https://github.com/NVIDIA-AI-IOT/jetcard#create-sd-card-snapshot
-2- Shrink Image Partitions and File Size: https://softwarebakery.com//shrinking-images-on-linux
+1. Create Image File from micro sd card: https://github.com/NVIDIA-AI-IOT/jetcard#create-sd-card-snapshot
+2. Shrink Image Partitions and File Size: https://softwarebakery.com//shrinking-images-on-linux
  
