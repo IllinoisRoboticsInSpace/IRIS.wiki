@@ -18,7 +18,7 @@ The IRIS development environment is meant to be consistent among all collaborato
 - MAC:
   - Intel MAC:
     - Virtual Box:
-      1. Download and Install (Virtual Box)[https://www.virtualbox.org/].
+      1. Download and Install [Virtual Box](https://www.virtualbox.org/).
       2. Create an virtual machine with similar features to that in the [Configure VMWare Virtual Machine](#Configure-VMWare-Virtual-Machine) section.
       3. Follow the [Installing ROS 2](#installing-ros-2) instructions.
   - M1 MAC:
