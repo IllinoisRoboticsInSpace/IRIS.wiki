@@ -42,7 +42,7 @@ sudo apt-get -y update && sudo apt-get -y upgrade
 ```
 - Clone the GitHub repo into the "~/colcon_ws/src" folder using the following command.
 ```bash
-cd ~/colcon_ws/src && git clone https://github.com/IllinoisRoboticsInSpace/IRIS-2023.git
+cd ~/colcon_ws/src && git clone https://github.com/IllinoisRoboticsInSpace/IRIS.git
 ```
 - Install Repo Dependencies and Make Packages Available in ROS
 ```bash
