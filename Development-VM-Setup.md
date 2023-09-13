@@ -69,7 +69,7 @@ source ~/colcon_ws/install/setup.bash
 - Select "Browse" and select the Ubuntu image.
 - Set the Easy Install Information to that in the [VMWare Installation Instructions](#VMware-Installation-Instructions) section.
   - The "Full Name" can be set to the "User name".
-- Set the "Virtual machine name" in our case we use "Ubuntu 22 Humble IRIS Base VM" and choose a location to store it (it is recommended to name the folder as the name of the virtual machine.
+- Set the "Virtual machine name" in our case we use "Ubuntu 20 Galactic IRIS Base VM" and choose a location to store it (it is recommended to name the folder as the name of the virtual machine.
 - Set the "Maximum disk size (GB)" to at least 30 GB.
   - Select "Split virtual disk into multiple files"
 - Select "Customize Hardware" and set the following:
