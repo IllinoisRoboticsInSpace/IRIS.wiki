@@ -42,3 +42,6 @@ In order to control the motors on our robot, the arduino needs to interact with 
 * Terminal #1(Run the micro-ros agent to translate arduino serial to ros msgs): `ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0`
 * Terminal #2(View the arduino's published messages): `ros2 topic echo micro_ros_arduino_node_publisher`
 * Make sure you see increasing numbers printing out when listening to the topic
+
+
+Python CRC package
