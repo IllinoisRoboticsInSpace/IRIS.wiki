@@ -1,4 +1,6 @@
 # IRIS Development Environment Setup
+> [!WARNING]  
+> This page is being updated and not reliable. Refer to the scripts in the `install_scripts` folder in the repo.
 
 The IRIS development environment is meant to be consistent among all collaborators as time spent configuring dependencies removes time from developing meaningful robot systems. This can be tricky as our development environment requires not only specific dependencies but also a specific operating system. Therefore it is recommended to develop in a virtual machine (vm) such that all development is isolated from the developer's host operating system so any changes to dependencies can be quickly and safely made. This is also necessary for students to keep their host operating system safe from any operating system level changes that might be done in the vm. The recommended and guaranteed way to setup your development environment is to use the preconfigured vm we provide.
 
