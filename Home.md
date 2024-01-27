@@ -4,7 +4,7 @@
 </p> -->
 
 <p align="center">
-<img style="float: right;" src="IRIS_Logo.png" alt="drawing" width="200">
+<img style="float: right;" src="images/IRIS_Logo.png" alt="drawing" width="200">
 </p>
 
 We are the Illinois Robotics in Space Autonomous Team! We represent UIUC at the NASA Lunabotics Competition.
