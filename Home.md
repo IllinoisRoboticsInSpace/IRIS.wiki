@@ -1,6 +1,10 @@
 # Welcome to the IRIS Auto wiki!
-<p align="center">
+<!-- <p align="center">
 <img style="float: right;" src="https://iris.ae.illinois.edu/static/media/IRIS-03.3a76f51df2623fed6eeb.png" alt="drawing" width="200">
+</p> -->
+
+<p align="center">
+<img style="float: right;" src="IRIS_Logo.png" alt="drawing" width="200">
 </p>
 
 We are the Illinois Robotics in Space Autonomous Team! We represent UIUC at the NASA Lunabotics Competition.
