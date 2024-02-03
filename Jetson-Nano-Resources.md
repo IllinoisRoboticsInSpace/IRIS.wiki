@@ -1,5 +1,5 @@
 # Jetson Nano Setup
-1. Flash a 64GB+ SD card (see section below for instructions) with the Unofficial Ubuntu 20 JetPack Image from: https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
+1. Flash a 64GB+ SD card (see [below](https://github.com/IllinoisRoboticsInSpace/IRIS/wiki/Jetson-Nano-Resources#flashing-sd-card)) with the Unofficial Ubuntu 20 JetPack Image from: https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
     - Remove Unwanted apps to get more space
         - Ex. `sudo apt purge teamviewer`
     - Default Login Info:
