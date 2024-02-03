@@ -1,5 +1,5 @@
 # Jetson Nano Setup
-1. Flash an SD card(64gb+) with the Unofficial Ubuntu 20 JetPack Image from: https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
+1. Flash a 64GB+ SD card (see section below for instructions) with the Unofficial Ubuntu 20 JetPack Image from: https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
     - Remove Unwanted apps to get more space
         - Ex. `sudo apt purge teamviewer`
     - Default Login Info:
@@ -25,4 +25,15 @@ Follow this: https://forums.developer.nvidia.com/t/how-to-run-a-script-on-boot/1
 # Make Jetson Nano Image
 1. Create Image File from micro sd card: https://github.com/NVIDIA-AI-IOT/jetcard#create-sd-card-snapshot
 2. Shrink Image Partitions and File Size: https://softwarebakery.com//shrinking-images-on-linux
+
+# Flashing SD Card
+1. Install [balena-etcher](https://etcher.balena.io/)
+2. Install relevant Ubuntu image from [Box](https://uofi.app.box.com/folder/222425768858)
+3. Plug in 128GB SD card
+4. Launch balena-etcher, select installed image and SD card, and flash
+5. Put SD card into Jetson and power it on
+<img src="https://d29g4g2dyqv443.cloudfront.net/sites/default/files/akamai/embedded/images/jetsonNano/gettingStarted/Jetson_Nano-Getting_Started-Setup-Insert_microSD-B01.png" width="256">
+
+6. Open "disks" application in Linux, make sure partition 1 (`\dev\mmcblk0p1`) is the same as size of SD card. If not, expand partition.
+7. Run install scripts: `\colcon_ws\src\IRIS\install_scripts\install_jetson_deps.sh`
  
